@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>محاكاة الدورة الدموية</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e0f7fa;
+            text-align: center;
+        }
+        h1 {
+            color: #00695c;
+        }
+        #body-img {
+            width: 400px;
+            position: relative;
+        }
+        .organ-btn {
+            position: absolute;
+            background-color: rgba(255,255,255,0.7);
+            border: 1px solid #00695c;
+            border-radius: 5px;
+            padding: 5px;
+            cursor: pointer;
+        }
+        #heart-btn { top: 180px; left: 180px; }
+        #lungs-btn { top: 120px; left: 150px; }
+        #liver-btn { top: 250px; left: 200px; }
+    </style>
+</head>
+<body>
+    <h1>محاكاة الدورة الدموية</h1>
+    <div style="position: relative; display: inline-block;">
+        <img id="body-img" src="https://i.ibb.co/6PmB6mB/body.png" alt="جسم الإنسان">
+        <button id="heart-btn" class="organ-btn">القلب</button>
+        <button id="lungs-btn" class="organ-btn">الرئتين</button>
+        <button id="liver-btn" class="organ-btn">الكبد</button>
+    </div>
+
+    <script>
+        function showInfo(organ) {
+            if(organ === 'heart') {
+                alert('القلب يضخ الدم إلى جميع أنحاء الجسم.');
+            } else if(organ === 'lungs') {
+                alert('الرئتين تزود الدم بالأكسجين وتتخلص من ثاني أكسيد الكربون.');
+            } else if(organ === 'liver') {
+                alert('الكبد ينقي الدم من السموم.');
+            }
+        }
+
+        document.getElementById('heart-btn').onclick = function() { showInfo('heart'); };
+        document.getElementById('lungs-btn').onclick = function() { showInfo('lungs'); };
+        document.getElementById('liver-btn').onclick = function() { showInfo('liver'); };
+    </script>
+</body>
+</html>
